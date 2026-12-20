@@ -2,7 +2,7 @@
 
 Software developer at [SJMarte](https://sjmarte.com).
 
-I build business software for the Dominican Republic: electronic invoicing, Odoo modules and localization, and point-of-sale integrations, mostly in Go and Python.
+I build business software for the Dominican Republic: electronic invoicing, Odoo modules and localization, and point-of-sale integrations, mostly in C#/.NET, Go and Python.
 
 Outside of client work I build tooling for AI coding agents and study operating systems and kernels.
 
@@ -18,8 +18,11 @@ Outside of client work I build tooling for AI coding agents and study operating 
 
 ## What I work with
 
-- **Languages:** Go, Python, JavaScript/TypeScript
+- **Languages:** C#, Go, Python, JavaScript/TypeScript
+- **.NET:** senior-level experience building business applications with C# and the .NET stack
+- **Databases:** SQL Server, PostgreSQL, SQLite
 - **Platforms:** Odoo (accounting, POS, Dominican localization), Linux, systemd
+- **Learning and enjoying:** Rust
 - **Interests:** developer tooling for AI agents, kernels and OS design
 
 ## Contact
